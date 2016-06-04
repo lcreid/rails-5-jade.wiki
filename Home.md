@@ -1,8 +1,10 @@
-Welcome to the rails-5-jade wiki!
+# Notes on How to Build:
 
-Here's notes on how to build:
+## Packer
+This blog post is awesome. Well done: https://blog.codeship.com/packer-vagrant-tutorial/.
 
-
+## Manual
+The rest of this is what I was doing earlier:
 
  1. Download the Ubuntu server ISO file from ubuntu.com
  2. Create a new VM from the VirtualBox GUI
