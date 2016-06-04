@@ -3,6 +3,15 @@
 ## Packer
 This blog post is awesome. Well done: https://blog.codeship.com/packer-vagrant-tutorial/.
 
+Ubuntu preseed: https://help.ubuntu.com/16.04/installation-guide/i386/apbs01.html#preseed-methods.
+
+From http://stackoverflow.com/questions/32272413/passwordless-sudo-using-ubuntu-preseed-and-packer:
+```
+d-i preseed/late_command string \
+    echo 'vagrant ALL=(ALL) NOPASSWD: ALL' > /target/etc/sudoers.d/vagrant ; \
+    in-target chmod 440 /etc/sudoers.d/vagrant ;
+```
+
 ## Manual
 The rest of this is what I was doing earlier:
 
