@@ -1,4 +1,4 @@
-# Notes on How to Build:
+# Notes on How to Build
 
 ## Packer
 This blog post is awesome. Well done: https://blog.codeship.com/packer-vagrant-tutorial/.
