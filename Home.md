@@ -3,7 +3,15 @@
 ## Packer
 This blog post is awesome. Well done: https://blog.codeship.com/packer-vagrant-tutorial/.
 
-Ubuntu preseed: https://help.ubuntu.com/16.04/installation-guide/i386/apbs01.html#preseed-methods.
+ISOLINUX for 16.04 has changed, so I had to modify the `boot_command` parameter to enter the installer parameters.
+
+You also need the Virtualbox guest addtions when building the Packer image:
+
+```
+sudo apt-get install virtualbox-guest-additions-iso
+```
+
+Ubuntu preseed: https://help.ubuntu.com/16.04/installation-guide/i386/apbs01.html#preseed-methods. This post also had lots of good info about the preseed (amongst other things): http://blog.scottlowe.org/2015/05/20/fully-automated-ubuntu-install/. The Gist from the preceding solved my question about how to get past the package selection questions: https://gist.github.com/lowescott/9116c0bf80f931a5eca2.
 
 From http://stackoverflow.com/questions/32272413/passwordless-sudo-using-ubuntu-preseed-and-packer:
 ```
